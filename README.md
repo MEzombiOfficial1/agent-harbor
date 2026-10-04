@@ -1,2 +1,50 @@
-# agent-harbor
-Agent Harbor for Windows: a desktop workspace for coding agents. Installers and updates.
+# Agent Harbor
+
+Agent Harbor is a Windows desktop app for running coding agents side by side.
+Claude Code, Codex, Gemini CLI, Qwen Code, GitHub Copilot CLI and OpenCode each
+open in their own real terminal window, grouped into workspaces, with saved
+accounts, shared MCP servers and skills, and messaging between agents.
+
+This repository only hosts the installers. The source code is not public.
+
+## Download
+
+Get the latest `Agent-Harbor-Setup-<version>-x64.exe` from
+[Releases](https://github.com/MEzombiOfficial1/agent-harbor/releases/latest).
+
+## Install
+
+Run the installer and pick a folder. The installer is not code-signed yet, so
+Windows may say "Windows protected your PC". Click **More info**, then
+**Run anyway**.
+
+The agent tools themselves are installed separately. Install the ones you
+want to use, then sign in to them from the app's **Accounts** page.
+
+## Updates
+
+The app checks this page for new versions, downloads them in the background
+and installs them the next time it restarts. You can turn this off, or check
+by hand, in **Settings > Updates**.
+
+Updating never touches your data. Workspaces, accounts, skills and history
+are stored in `%APPDATA%\agent-harbor` and stay in place; the app also keeps a
+backup of its saved state from before each update in
+`%APPDATA%\agent-harbor\backups`.
+
+To install a newer version by hand, close Agent Harbor and run the new
+installer over the old one.
+
+## Requirements
+
+Windows 10 or 11, 64-bit.
+
+## License
+
+Copyright (c) 2026 MEzombiOfficial1. All rights reserved.
+
+You may install and use the official builds. Copying, modifying,
+redistributing or reverse engineering Agent Harbor is not allowed. See
+[LICENSE](LICENSE) for the full terms. Open-source components included in the
+app keep their own licenses, listed in `THIRD_PARTY_NOTICES.md` inside the
+installed program folder.
