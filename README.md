@@ -5,6 +5,10 @@ Claude Code, Codex, Gemini CLI, Qwen Code, GitHub Copilot CLI and OpenCode each
 open in their own real terminal window, grouped into workspaces, with saved
 accounts, shared MCP servers and skills, and messaging between agents.
 
+Version 1.0 is a full rewrite in native Rust. The window and the engine run in
+one process, and it uses almost no CPU while nothing happens. Themes: Folio,
+Liquid Glass, Sakura and your own.
+
 This repository only hosts the installers. The source code is not public.
 
 ## Download
@@ -28,16 +32,17 @@ and installs them the next time it restarts. You can turn this off, or check
 by hand, in **Settings > Updates**.
 
 Updating never touches your data. Workspaces, accounts, skills and history
-are stored in `%APPDATA%\agent-harbor` and stay in place; the app also keeps a
-backup of its saved state from before each update in
-`%APPDATA%\agent-harbor\backups`.
+are stored in `%APPDATA%\agent-harbor` and stay in place; before a new version
+opens older data it saves a copy in `%APPDATA%\agent-harbor\before-update`.
+Beta versions update to 1.0 the same way.
 
 To install a newer version by hand, close Agent Harbor and run the new
 installer over the old one.
 
 ## Requirements
 
-Windows 10 or 11, 64-bit.
+Windows 10 or 11, 64-bit. The built in browser needs the WebView2 runtime,
+which is part of Windows 11.
 
 ## License
 
