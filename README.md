@@ -7,7 +7,7 @@ accounts, shared MCP servers and skills, and messaging between agents.
 
 Version 1.0 is a full rewrite in native Rust. The window and the engine run in
 one process, and it uses almost no CPU while nothing happens. Themes: Folio,
-Liquid Glass, Sakura and your own.
+Sakura and your own.
 
 This repository only hosts the installers. The source code is not public.
 
