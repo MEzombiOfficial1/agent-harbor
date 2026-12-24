@@ -22,8 +22,9 @@ Run the installer and pick a folder. The installer is not code-signed yet, so
 Windows may say "Windows protected your PC". Click **More info**, then
 **Run anyway**.
 
-The agent tools themselves are installed separately. Install the ones you
-want to use, then sign in to them from the app's **Accounts** page.
+The app finds agent tools you already have. Missing ones can be downloaded and
+updated in the app, under **New session** or **Settings > Agent tools**. Then
+sign in on the **Accounts** page or inside the tool's first terminal.
 
 ## Updates
 
