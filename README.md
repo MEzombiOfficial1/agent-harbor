@@ -3,7 +3,9 @@
 Agent Harbor is a Windows desktop app for running coding agents side by side.
 Claude Code, Codex, Gemini CLI, Qwen Code, GitHub Copilot CLI and OpenCode each
 open in their own real terminal window, grouped into workspaces, with saved
-accounts, shared MCP servers and skills, and messaging between agents.
+accounts, shared MCP servers and skills, and messaging between agents. A board
+per workspace shows every task, locks files and has finished work checked, so
+agents do not work against each other.
 
 Version 1.0 is a full rewrite in native Rust. The window and the engine run in
 one process, and it uses almost no CPU while nothing happens. Themes: Folio,
